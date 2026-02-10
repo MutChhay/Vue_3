@@ -1,0 +1,44 @@
+@import "preline/variants.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional custom styles */
+
+@layer components {
+    .btn {
+        @apply inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-lg hover: bg-blue-700;
+    }
+}
+
+
+/* Removed invalid @source at-rule; import Preline JS in your app entry instead, for example:
+   in src/main.js: import "preline";
+   or include via a <script src="node_modules/preline/dist/preline.js"></script> */
+
+
+/* .fade-enter-active,
+.fade-leave-active {
+    transition: all 0.45s ease-in-out;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.fade-enter-to,
+.fade-leave-from {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@layer base {
+    button:not(:disabled),
+    [role="button"]:not(:disabled) {
+        cursor: pointer;
+    }
+}
+
+@custom-variant hover (&:hover); */
